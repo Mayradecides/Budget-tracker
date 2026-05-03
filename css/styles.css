@@ -1,0 +1,38 @@
+:root{
+	--bg:linear-gradient(180deg,#f6fbff 0%, #f4f7fb 100%);
+	--card:#ffffff;
+	--accent:#266d6a;
+	--accent-2:#3aa7a3;
+	--muted:#6b7280;
+	--radius:12px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:#0f172a;font-family:Inter,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white;padding:20px 16px}
+.header-inner{max-width:980px;margin:0 auto}
+h1{margin:0;font-weight:700;letter-spacing:-0.5px}
+.subtitle{margin:6px 0 0;color:rgba(255,255,255,0.9)}
+.container{display:flex;gap:20px;padding:24px;max-width:980px;margin:18px auto}
+.panel{background:var(--card);padding:18px;border-radius:var(--radius);flex:1;box-shadow:0 6px 20px rgba(16,24,40,0.06)}
+.row{display:flex;gap:10px;margin:10px 0}
+input,select,button{padding:10px;border:1px solid #e6eef2;border-radius:10px;font-size:0.95rem}
+input:focus,select:focus,button:focus{outline:none;box-shadow:0 0 0 3px rgba(42,122,120,0.08)}
+button{background:var(--accent);color:#fff;border:none;cursor:pointer;padding:10px 14px}
+button.secondary{background:#eef6f6;color:var(--accent);border:1px solid rgba(38,109,106,0.08)}
+button[disabled]{opacity:.6;cursor:default}
+.list{list-style:none;padding:0;margin:0}
+.list li{padding:12px;border-bottom:1px solid #f1f5f9;display:flex;justify-content:space-between;align-items:center}
+#categories .cat{display:flex;flex-direction:column;gap:6px;margin:10px 0;padding:8px;border-radius:8px;background:linear-gradient(180deg,rgba(40,50,55,0.02),transparent)}
+.cat-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.smallMuted{color:var(--muted);font-size:.9rem}
+.muted{color:var(--muted)}
+footer{padding:12px 16px;color:var(--muted);text-align:center}
+
+.progress{background:#eef6f6;border-radius:999px;overflow:hidden;height:12px}
+.progress-bar{height:100%;background:linear-gradient(90deg,var(--accent-2),var(--accent));width:0%;transition:width .5s ease}
+
+@media (max-width:900px){
+	.container{flex-direction:column;padding:12px}
+}
+
